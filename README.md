@@ -10,10 +10,10 @@ This repository contains the code of the experiments on the synthetic datasets a
 
 | Dataset | MLP (classical LRP) | VQC with CNOT (VQC+C) | VQC without CNOT (VQC-C) |
 |---|---|---|---|
-| Synthetic 1 (linear) | [notebook](notebooks/synthetic_1/synthetic_1_mlp.ipynb) | [notebook](notebooks/synthetic_1/synthetic_1_vqc_cnot.ipynb) | [notebook](notebooks/synthetic_1/synthetic_1_vqc_no_cnot.ipynb) |
-| Synthetic 2 (nonlinear) | [notebook](notebooks/synthetic_2/synthetic_2_mlp.ipynb) | [notebook](notebooks/synthetic_2/synthetic_2_vqc_cnot.ipynb) | [notebook](notebooks/synthetic_2/synthetic_2_vqc_no_cnot.ipynb) |
-| Synthetic 3 (complex nonlinear) | [notebook](notebooks/synthetic_3/synthetic_3_mlp.ipynb) | [notebook](notebooks/synthetic_3/synthetic_3_vqc_cnot.ipynb) | [notebook](notebooks/synthetic_3/synthetic_3_vqc_no_cnot.ipynb) |
-| Titanic | [notebook](notebooks/titanic/titanic_mlp.ipynb) | [notebook](notebooks/titanic/titanic_vqc_cnot.ipynb) | [notebook](notebooks/titanic/titanic_vqc_no_cnot.ipynb) |
+| Synthetic 1 (linear) | [notebook](synthetic_1/synthetic_1_mlp.ipynb) | [notebook](synthetic_1/synthetic_1_vqc_cnot.ipynb) | [notebook](synthetic_1/synthetic_1_vqc_no_cnot.ipynb) |
+| Synthetic 2 (nonlinear) | [notebook](synthetic_2/synthetic_2_mlp.ipynb) | [notebook](synthetic_2/synthetic_2_vqc_cnot.ipynb) | [notebook](synthetic_2/synthetic_2_vqc_no_cnot.ipynb) |
+| Synthetic 3 (complex nonlinear) | [notebook](synthetic_3/synthetic_3_mlp.ipynb) | [notebook](synthetic_3/synthetic_3_vqc_cnot.ipynb) | [notebook](synthetic_3/synthetic_3_vqc_no_cnot.ipynb) |
+| Titanic | [notebook](titanic/titanic_mlp.ipynb) | [notebook](titanic/titanic_vqc_cnot.ipynb) | [notebook](titanic/titanic_vqc_no_cnot.ipynb) |
 
 Each notebook prepares the data, trains the model, computes the explanations (LRP or HQXplain, SHAP, and LIME), and evaluates them by perturbation. The saved outputs correspond to the runs reported in the article. The code comments are in Portuguese.
 
