@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+torch
+pennylane
+shap
+lime
+jupyter
